@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Online Shop</title>
+</head>
+<body>
+    <!-- HEADER -->
+<header class="header">
+<div class="header-container">
+  <div class="logo">
+    <img src="images/LOGO.png" alt="Shop Logo"> 
+  </div>
+<nav class="nav-menu"><ul>
+<ul>
+<li><a href="index 2.0.html">Inicio</a></li>
+<li><a href="index 2.0.html#productos">Productos</a></li>
+<li><a href="nosotros.html">Nosotros</a></li>
+<li><a href="ofertas.html">Ofertas</a></li>
+</ul>
+</nav>
+<div class="cart-icon">
+      <button id="cart-btn">🛒 Cart (<span id="cart-count">0</span>)</button>
+        </div>
+    </div>
+  
+<div class="header-actions">
+  <i class="fa-solid fa-user">
+ <form action="registro.html" method="get">
+        <button class="register-btn">Registrarse</button>
+  </form>
+  <form action="inicio_sesion.html" method="get">
+        <button class="login-btn">Iniciar sesión</button>
+  </form>
+  </i>
+
+</div>
+</header>
+ <!-- MAIN CONTENT -->
+<main class="main-content">
+        <!-- HERO SECTION -->
+<section class="hero" id="home">
+<div class="hero-content">
+  <h2>Welcome to My Shop</h2>
+    <p>Discover amazing products at great prices</p>
+    </div>
+        </section>
+
+        <!-- PRODUCTS SECTION -->
+        <section class="products-section" id="products">
+            <h2>Featured Products</h2>
+            <div class="products-grid" id="products-grid">
+                <div class="product-card">
+                    <img src="product1.jpg" alt="Product 1">
+                    <h3>Product 1</h3>
+                    <p class="description">High quality product</p>
+                    <p class="price">$19.99</p>
+                    <button class="add-to-cart-btn" data-product="Product 1" data-price="19.99">Add to Cart</button>
+                </div>
+
+                <div class="product-card">
+                    <img src="product2.jpg" alt="Product 2">
+                    <h3>Product 2</h3>
+                    <p class="description">Premium quality item</p>
+                    <p class="price">$29.99</p>
+                    <button class="add-to-cart-btn" data-product="Product 2" data-price="29.99">Add to Cart</button>
+                </div>
+
+                <div class="product-card">
+                    <img src="product3.jpg" alt="Product 3">
+                    <h3>Product 3</h3>
+                    <p class="description">Best seller</p>
+                    <p class="price">$39.99</p>
+                    <button class="add-to-cart-btn" data-product="Product 3" data-price="39.99">Add to Cart</button>
+                </div>
+
+                <div class="product-card">
+                    <img src="product4.jpg" alt="Product 4">
+                    <h3>Product 4</h3>
+                    <p class="description">Limited edition</p>
+                    <p class="price">$49.99</p>
+                    <button class="add-to-cart-btn" data-product="Product 4" data-price="49.99">Add to Cart</button>
+                </div>
+
+                <div class="product-card">
+                    <img src="product5.jpg" alt="Product 5">
+                    <h3>Product 5</h3>
+                    <p class="description">Exclusive design</p>
+                    <p class="price">$59.99</p>
+                    <button class="add-to-cart-btn" data-product="Product 5" data-price="59.99">Add to Cart</button>
+                </div>
+
+                <div class="product-card">
+                    <img src="product6.jpg" alt="Product 6">
+                    <h3>Product 6</h3>
+                    <p class="description">Customer favorite</p>
+                    <p class="price">$24.99</p>
+                    <button class="add-to-cart-btn" data-product="Product 6" data-price="24.99">Add to Cart</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- SHOPPING CART SECTION -->
+        <section class="cart-section" id="cart-section" style="display: none;">
+            <div class="cart-container">
+                <h2>Shopping Cart</h2>
+                <button id="close-cart" class="close-btn">✕ Close</button>
+                <div id="cart-items" class="cart-items">
+                    <p class="empty-cart">Your cart is empty</p>
+                </div>
+                <div class="cart-summary">
+                    <h3>Total: $<span id="total-price">0.00</span></h3>
+                    <button id="checkout-btn" class="checkout-btn">Proceed to Checkout</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2026 My Shop. All rights reserved.</p>
+            <ul class="footer-links">
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">Terms of Service</a></li>
+            </ul>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
